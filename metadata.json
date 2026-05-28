@@ -1,0 +1,6 @@
+{
+  "name": "Image Editor",
+  "description": "An elegant, interactive single-screen photo studio featuring creative filters, fine adjustments, transforms, and side-by-side comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
